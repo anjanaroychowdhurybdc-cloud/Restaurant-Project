@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symphony | Fine Dining</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-ring"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-custom navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">SYMPHONY</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Reservations</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Parallax Hero -->
+    <section class="hero-section">
+        <div class="hero-bg"></div> <!-- Parallax background moves relative to scroll -->
+        <div class="container hero-content">
+            <p class="reveal-scale">Welcome to</p>
+            <h1 class="reveal delay-100">A Culinary Experience</h1>
+            <p class="reveal delay-200 mb-5">Where passion meets the plate.</p>
+            <a href="menu.html" class="btn btn-gold reveal-scale delay-300">Discover Menu</a>
+        </div>
+    </section>
+
+    <!-- Featured Menu -->
+    <section class="py-5" style="margin-top: 50px;">
+        <div class="container py-5 text-center">
+            <p class="text-uppercase text-muted" style="letter-spacing: 2px;">Taste the Magic</p>
+            <h2 class="brand-font mb-5" style="color: var(--accent-gold); font-size: 3rem;">Signature Dishes</h2>
+
+            <div class="row g-4 mt-4">
+                <!-- Dish 1 -->
+                <div class="col-md-4 reveal-left">
+                    <div class="food-card">
+                        <div class="food-icon">🥩</div>
+                        <h4 class="brand-font my-3 text-white">Wagyu Ribeye</h4>
+                        <p class="text-muted small mb-4">Dry-aged for 45 days, served with truffle butter and wild
+                            mushrooms.</p>
+                        <div class="price">$120</div>
+                    </div>
+                </div>
+                <!-- Dish 2 -->
+                <div class="col-md-4 reveal">
+                    <div class="food-card">
+                        <div class="food-icon">🦞</div>
+                        <h4 class="brand-font my-3 text-white">Butter Poached Lobster</h4>
+                        <p class="text-muted small mb-4">Fresh caught Maine lobster, lightly poached in garlic herb
+                            butter.</p>
+                        <div class="price">$95</div>
+                    </div>
+                </div>
+                <!-- Dish 3 -->
+                <div class="col-md-4 reveal-right">
+                    <div class="food-card">
+                        <div class="food-icon">🍰</div>
+                        <h4 class="brand-font my-3 text-white">Gold Leaf Opera</h4>
+                        <p class="text-muted small mb-4">Layers of almond sponge, espresso syrup, French buttercream,
+                            and 24k gold.</p>
+                        <div class="price">$45</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-dark text-center mt-5">
+        <div class="container">
+            <h2 class="brand-font" style="color: var(--accent-gold);">SYMPHONY</h2>
+            <p class="text-muted fst-italic mb-4">A symphony of flavors in every bite.</p>
+
+            <div class="mb-4">
+                <a href="#" class="social-icon">f</a>
+                <a href="#" class="social-icon">t</a>
+                <a href="#" class="social-icon">in</a>
+            </div>
+            <p class="text-muted small">&copy; 2026 Symphony Dining. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
